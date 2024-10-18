@@ -10,5 +10,20 @@ The project is a CLI (command line tool) which utilizes Livepeer SDK and LivePee
 ### Commands Example
 
 1. Upload an asset from local machine
+bin/lpaisumseg assetupload <Video Path>
 ```
-
+$bin/lpaisumseg assetupload /tmp/football.mp4
+Uploading football.mp4 to livepeer
+Asset ID: c4c16611-b523-48b0-b0c1-5e0c17cf0847
+Asset Playback: c4c190c2oj4ic1lv
+2024/10/18 22:10:24 Asset uploaded successfully.
+2024/10/18 22:10:24 IPFS link will be available once processing is complete.
+2024/10/18 22:10:24 Storage status is not available yet. Retrying...
+2024/10/18 22:10:35 Storage status is not available yet. Retrying...
+2024/10/18 22:10:45 Storage status is not available yet. Retrying...
+2024/10/18 22:10:56 Storage status is not available yet. Retrying...
+024/10/18 22:12:41 Storage status: ready
+2024/10/18 22:12:41 Store to IPFS completed!
+Asset URL link: https://vod-cdn.lp-playback.studio/raw/jxf4iblf6wlsyor6526t4tcmtmqa/catalyst-vod-com/hls/c4c190c2oj4ic1lv/video/download.mp4
+2024/10/18 22:12:42 IPFS Asset URL Link: https://ipfs.io/ipfs/bafybeiggsvwyupqplykjbup7pttyam5sysyquksnqdyuadhrysazv2v7uq
+```
