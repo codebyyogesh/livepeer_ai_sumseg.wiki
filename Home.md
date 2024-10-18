@@ -64,3 +64,20 @@ Current status : IN_PROGRESS
 Subtitles written to bin/subtitle.txt
 ```
 
+4. Get summary of a video. The summary.txt is available in the bin directory.
+
+$bin/lpaisumseg summary < Video URL >
+
+
+```
+bin/lpaisumseg caption https://ipfs.io/ipfs/bafybeiggsvwyupqplykjbup7pttyam5sysyquksnqdyuadhrysazv2v7uq
+Content-Length: 1571517 bytes
+File uploaded successfully to S3: 
+Current status : IN_PROGRESS
+Current status : IN_PROGRESS
+Current status : IN_PROGRESS
+Current status : IN_PROGRESS
+
+Summary written to bin/summary.txt
+```
+
