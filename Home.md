@@ -81,3 +81,14 @@ Current status : IN_PROGRESS
 Summary written to bin/summary.txt
 ```
 
+4. Text to image using a prompt.
+
+$bin/lpaisumseg texttoimage "prompt"
+
+```
+bin/lpaisumseg texttoimage "A man driving the red car with sunset and a dog listening to music"
+
+ response: https://obj-store.livepeer.cloud/livepeer-cloud-ai-images/b01d1801/e5d80662.png
+
+```
+
