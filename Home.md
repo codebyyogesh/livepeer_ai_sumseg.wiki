@@ -28,3 +28,21 @@ Asset Playback: c4c190c2oj4ic1lv
 Asset URL link: https://vod-cdn.lp-playback.studio/raw/jxf4iblf6wlsyor6526t4tcmtmqa/catalyst-vod-com/hls/c4c190c2oj4ic1lv/video/download.mp4
 2024/10/18 22:12:42 IPFS Asset URL Link: https://ipfs.io/ipfs/bafybeiggsvwyupqplykjbup7pttyam5sysyquksnqdyuadhrysazv2v7uq
 ```
+
+2. Get captions (transcribe) from a video. The caption.txt is available in the bin directory.
+
+$bin/lpaisumseg caption < Video URL >
+
+
+```
+bin/lpaisumseg caption https://ipfs.io/ipfs/bafybeiggsvwyupqplykjbup7pttyam5sysyquksnqdyuadhrysazv2v7uq
+Content-Length: 1571517 bytes
+File uploaded successfully to S3: 
+Current status : IN_PROGRESS
+Current status : IN_PROGRESS
+Current status : IN_PROGRESS
+Current status : IN_PROGRESS
+
+Captions written to bin/caption.txt
+
+```
