@@ -10,7 +10,8 @@ The project is a CLI (command line tool) which utilizes Livepeer SDK and LivePee
 ### Commands Example
 
 1. Upload an asset from local machine
-bin/lpaisumseg assetupload <Video Path>
+
+$bin/lpaisumseg assetupload <Video Path>
 ```
 $bin/lpaisumseg assetupload /tmp/football.mp4
 Uploading football.mp4 to livepeer
