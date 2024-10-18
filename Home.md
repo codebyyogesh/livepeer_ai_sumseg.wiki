@@ -88,7 +88,18 @@ $bin/lpaisumseg texttoimage "prompt"
 ```
 bin/lpaisumseg texttoimage "A man driving the red car with sunset and a dog listening to music"
 
- response: https://obj-store.livepeer.cloud/livepeer-cloud-ai-images/b01d1801/e5d80662.png
+ Response: https://obj-store.livepeer.cloud/livepeer-cloud-ai-images/b01d1801/e5d80662.png
+
+```
+
+5. Image to video.
+
+$bin/lpaisumseg imagetovideo < Image URL >
+
+```
+bin/lpaisumseg imagetovideo https://obj-store.livepeer.cloud/livepeer-cloud-ai-images/3b25ee68/00b17534.png
+
+Response: https://obj-store.livepeer.cloud/livepeer-cloud-ai-images/889498cd/139e5520.mp4
 
 ```
 
