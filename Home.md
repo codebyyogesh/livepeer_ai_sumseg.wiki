@@ -46,3 +46,21 @@ Current status : IN_PROGRESS
 Captions written to bin/caption.txt
 
 ```
+
+3. Get subtitles from a video. The subtitles.srt is available in the bin directory.
+
+$bin/lpaisumseg subtitles < Video URL >
+
+
+```
+bin/lpaisumseg caption https://ipfs.io/ipfs/bafybeiggsvwyupqplykjbup7pttyam5sysyquksnqdyuadhrysazv2v7uq
+Content-Length: 1571517 bytes
+File uploaded successfully to S3: 
+Current status : IN_PROGRESS
+Current status : IN_PROGRESS
+Current status : IN_PROGRESS
+Current status : IN_PROGRESS
+
+Subtitles written to bin/subtitle.txt
+```
+
